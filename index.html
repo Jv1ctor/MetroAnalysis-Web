@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Visualização Completa de Grafo</title>
+  <script src="https://unpkg.com/cytoscape/dist/cytoscape.min.js"></script>
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+
+<body>
+  <h2>Grafo Direcionado com Loops e Relações Bidirecionais do Projeto 10</h2>
+
+  <div class="app">
+    <aside class="sidebar">
+      <div class="sidebar-group">
+        <button id="reflective">Reflexibilidade</button>
+        <button id="symmitric">Simetria</button>
+        <button id="transitive">Transitividade</button>
+      </div>
+      <hr>
+      <div class="sidebar-group">
+        <button id="maximal">Maximais</button>
+        <button id="minimal">Minimais</button>
+        <button id="max">Maior</button>
+        <button id="min">Menor</button>
+      </div>
+    </aside>
+
+    <main class="content">
+      <div id="cy"></div>
+      <div class="actions">
+        <button id="reset">reset</button>
+      </div>
+    </main>
+  </div>
+
+  <!-- Scripts organizados por ordem de dependência -->
+  <script src="data/graphData.js"></script>
+  <script src="data/Stations.js"></script>
+  <script src="utils/transformArrayInMatrix.js"></script>
+  <script src="events/allEvents.js"></script>
+  <script src="events/reset.js"></script>
+  <script src="config/graphStyles.js"></script>
+  <script src="config/layoutOptions.js"></script>
+  <script src="src/graphUtils.js"></script>
+  <script src="src/app.js"></script>
+</body>
+
+</html>
